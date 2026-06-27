@@ -140,21 +140,4 @@ python 7_experimental_validation.py
 - ML-guided experimental design
 - Limitations and future work
 
-## Citation
 
-If you use this pipeline in your research, please cite:
-
-```
-[Your Paper Title]
-[Authors]
-[Journal/Conference]
-[Year]
-```
-
-## License
-
-[Your License]
-
-## Contact
-
-[Your Contact Information]
